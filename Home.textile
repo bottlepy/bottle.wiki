@@ -12,6 +12,6 @@ h2. Links
 * "Github Project Page":gh
 * "Forum Thread":pf (german)
 
-[pypi]: http://pypi.python.org/pypi/bottle
-[gh]: http://github.com/defnull/bottle
-[pf]: http://www.python-forum.de/topic-19451.html
+[pypi]http://pypi.python.org/pypi/bottle
+[gh]http://github.com/defnull/bottle
+[pf]http://www.python-forum.de/topic-19451.html
