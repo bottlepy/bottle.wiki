@@ -1,6 +1,16 @@
 !http://bottle.paws.de/bottle-logo.png!
 Bottle is a fast and simple micro-framework for small web-applications.
 
+h2. Example
+
+bc. from bottle import route, run
+@route('/hello/:name')
+def hello(name):
+    return 'Hello, %s' % name
+run(host='localhost', port=8080)
+# --> http://localhost:8080/hello/world
+
+
 h2. Links
 
 * "Bottle Homepage and Documentation":home
