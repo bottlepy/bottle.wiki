@@ -1,5 +1,5 @@
 !http://bottle.paws.de/bottle-logo.png!
-Bottle is a fast and simple mirco-framework for small web-applications.
+Bottle is a fast and simple micro-framework for small web-applications.
 
 h2. Links
 
