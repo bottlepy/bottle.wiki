@@ -1,1 +1,16 @@
-Welcome to the bottle wiki!
+h1. Bottle Web Framework
+
+Bottle is a fast and simple mirco-framework for small web-applications. It offers request dispatching with url parameter support, templates, a buildin HTTP server and adapters for many third party WSGI/HTTP-server and template engines.
+
+h2. Installation and Dependencies
+
+You can install bottle with @easy_install bottle@ or just download @bottle.py@ and place it in your project directory. There are no dependencies other than the Python Standard Library.
+
+h2. Links
+  * "Python Package Index Page":pypi
+  * "Github Project Page":gh
+  * "Forum Thread":pf (german)
+
+[pypi]: http://pypi.python.org/pypi/bottle
+[gh]: http://github.com/defnull/bottle
+[pf]: http://www.python-forum.de/topic-19451.html
