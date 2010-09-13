@@ -8,9 +8,9 @@ You can install bottle with @easy_install bottle@ or just download @bottle.py@ a
 
 h2. Links
 
-  * "Python Package Index Page":pypi
-  * "Github Project Page":gh
-  * "Forum Thread":pf (german)
+* "Python Package Index Page":pypi
+* "Github Project Page":gh
+* "Forum Thread":pf (german)
 
 [pypi]: http://pypi.python.org/pypi/bottle
 [gh]: http://github.com/defnull/bottle
