@@ -1,4 +1,4 @@
-!http://bottle.paws.de/bottle-logo.png!
+!http://bottlepy.org/bottle-logo.png!
 Bottle is a fast and simple micro-framework for small web-applications.
 
 h2. Example
