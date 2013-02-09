@@ -1,4 +1,4 @@
-!http://bottlepy.org/docs/dev/_static/logo_nav.png!
+!https://a248.e.akamai.net/camo.github.com/349e7355ffc6d86413a9f9f04ab5d58b8e50b314/687474703a2f2f626f74746c6570792e6f72672f646f63732f6465762f5f7374617469632f6c6f676f5f6e61762e706e67!
 Bottle is a fast and simple micro-framework for small web-applications.
 
 h2. Example
