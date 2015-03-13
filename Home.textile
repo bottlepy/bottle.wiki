@@ -17,9 +17,9 @@ h2. Links
 * "Bottle Homepage and Documentation":home
 * "Python Package Index Page":pypi
 * "Github Project Page":gh
-* -"Forum Thread":pf (german)-
+* "Forum Thread":pf (german)
 
 [home]http://bottlepy.org/
 [pypi]http://pypi.python.org/pypi/bottle
 [gh]http://github.com/defnull/bottle
-[pf]http://www.python-forum.de/topic-19451.html
+[pf]http://www.python-forum.de/viewtopic.php?f=9&t=19451
