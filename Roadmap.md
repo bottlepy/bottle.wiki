@@ -23,3 +23,4 @@ The upcoming **0.*** releases are there to make the transition to version **1.0*
 
 ## Bottle 3.0
 - [ ] Drop Support for Python 2
+
