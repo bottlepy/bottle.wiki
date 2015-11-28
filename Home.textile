@@ -4,8 +4,7 @@ Bottle is a fast and simple micro-framework for small web-applications.
 
 h2. Example
 
-bc.
-    from bottle import route, run
+bc. from bottle import route, run
     @route('/hello/<name>')
     def hello(name):
         return 'Hello, %s' % name
