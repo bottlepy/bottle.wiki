@@ -1,0 +1,1 @@
+[Documentation](http://bottlepy.org) [Blog](http://blog.bottlepy.org)
