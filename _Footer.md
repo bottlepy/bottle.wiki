@@ -1,1 +1,1 @@
-[Documentation](http://bottlepy.org) [Blog](http://blog.bottlepy.org)
+[Documentation](http://bottlepy.org) - [Blog](http://blog.bottlepy.org) - [Wiki](https://github.com/bottlepy/bottle/wiki/)
