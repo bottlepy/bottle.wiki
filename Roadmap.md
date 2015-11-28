@@ -4,8 +4,19 @@ The upcoming **0.*** releases are there to make the transition to version **1.0*
 
 ## Bottle 1.0
 - [ ] Drop Support for Python 2.5
-- [ ] Move to dependency injection, drop module globals.
-- [ ] 
+- [ ] Move to dependency injection (DI):
+  - [ ] Integrate the [bottle-inject](https://github.com/bottlepy/bottle-inject) plugin or similar functionality.
+  - [ ] Drop module globals (request/response)
+  - [ ] Discourage trivial plugins that can be replaced with DI.
+- [ ] Move to application bound configuration (``app.config``)
+  - [ ] Drop module-level settings (e.g. ``TEMPLATE_PATH``)
+- [ ] Improve mount/merge functionality to allow complex applications.
+- [ ] Provide a test framework specifically for bottle (based on webtest?)
+- [ ] Improve documentation
+  - [ ] Streamline multilingual documentation.
+  - [ ] Provide a non-trivial example application with multiple interlinking applications.
+  - [ ] Provide working examples for the most common use cases.
+  - [ ] Include all examples into the test environment.
 
 ## Bottle 2.0
 - [ ] Drop Support for Python 2.6 and 3.3
