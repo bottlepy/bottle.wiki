@@ -17,3 +17,4 @@ Bottle is a fast and simple micro-framework for small web-applications.
 * [Bottle Homepage and Documentation](http://bottlepy.org/)
 * [Python Package Index Page](http://pypi.python.org/pypi/bottle)
 * [Github Project Page](http://github.com/bottlepy/bottle)
+* [Python online courses](https://skillcombo.com/topic/python/)
